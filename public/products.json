@@ -1,0 +1,112 @@
+[
+  {
+    "id": "1",
+    "title": "iPhone 17",
+    "category": "Smartphone",
+    "price": "$799",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-compare-iphone-17-202509?wid=400&hei=512&fmt=jpeg&qlt=90&.v=M0dlUVBobHVpY1h1dmlaR3RZekpENGh0eTVTNkN2NWpWZVAwbzMwQlBCTkxxZU5scXpES1hnUm96ckN1R2pZNzE1UUxLT2t0cW42N3FvQzVqaGhrVVdOYlhLRTRlSkhOek1uU0FrcE9uTHgrYWpGdS9XeFgvbS9ITnNYOEhYaG4",
+    "description": "iPhone 17 has a beautiful, durable design that's available in five refined colors. It features the new 48MP Dual Fusion camera system",
+    "rating": 4.5,
+    "reviewsCount": 142
+  },
+  {
+    "id": "2",
+    "title": "iPhone 17",
+    "category": "Smartphone",
+    "price": "$1199",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-card-40-17pro-202509_FMT_WHH?wid=508&hei=472&fmt=p-jpg&qlt=95&.v=WVVFRzUzVk1oblJhbW9PbGNSU25ja3doNjVzb1FWSTVwZWJJYThYTHlrNzQzbUlIR1RvazhDRHNOQlYvM3g2dFIwdkZSSnBZYjhOaHBpM2lkYTFBUEZHTmVoMWFVZloyU3lqdmZCOUFEeDF6K2N6UFd4K21VWHNnbWZBQ3hSanQ",
+    "description": "iPhone 17 with futuristic design, upgraded processor, and ProMotion XDR display.",
+    "rating": 4.7,
+    "reviewsCount": 87
+  },
+  {
+    "id": "",
+    "title": "MacBook Air M2",
+    "category": "Laptop",
+    "price": "$1199",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba13-skyblue-select-202503?wid=904&hei=840&fmt=jpeg&qlt=90&.v=M2RyY09CWXlTQUp1KzEveHR6VXNxcTQ1bzN1SitYTU83Mm9wbk1xa1lWNC9UNzNvY2N5NXJTTDQ2YkVYYmVXakJkRlpCNVhYU3AwTldRQldlSnpRa0lIV0Fmdk9rUlVsZ3hnNXZ3K3lEVlk",
+    "description": "Lightweight MacBook Air with M2 chip, up to 18 hours of battery life, and bright Retina display.",
+    "rating": 4.8,
+    "reviewsCount": 98
+  },
+  {
+    "id": "4",
+    "title": "MacBook Pro M4",
+    "category": "Laptop",
+    "price": "$1499",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mbp14-silver-cto-hero-202410?wid=840&hei=504&fmt=jpeg&qlt=90&.v=VS9GZkg3REhOOHRkSTlzK0dOQWlHamNzMjVqd0pPMk5YaURoT1Axa2JuN3FiZjF4cU9QU2ZXWTVPOWkra3huOU14MXJScFRZN3Y5OWZsRXVrN1k4cFduaSsvUlA5NzFEZEJ3N0VUUzhEeTg  ",
+    "description": "The MacBook Pro with M4 chips (Pro and Max) is a 2024 model featuring an advanced M4 chip for enhanced AI capabilities, a 120Hz mini-LED display",
+    "rating": 4.9,
+    "reviewsCount": 56
+  },
+  {
+    "id": "5",
+    "title": "iPhone 17 Air",
+    "category": "Phone",
+    "price": "$999",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-compare-iphone-air-202509?wid=400&hei=512&fmt=jpeg&qlt=90&.v=M0dlUVBobHVpY1h1dmlaR3RZekpEMGtrRFZUNExaR0FUNGxJZXJuT2lqUjE5VXk1QVF5NWxrMFlTNWNpV2huNWJGcXNRQnFCV0w3WVRjTExvdm1ic2NoTUQ2WjUxaUc1ZkZEelM1b1dGZTRVRk5BYjU4dkMrYjBKSjFqVXFOVGg",
+    "description": "The thinnest iPhone ever. With the power of the A19 Pro chip inside. The new Center Stage front camera. And Ceramic Shield front and back.",
+    "rating": 4.9,
+    "reviewsCount": 56
+  },
+  {
+    "id": "6",
+    "title": "iPad Pro 12.9",
+    "category": "Tablet",
+    "price": "$1099",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-card-40-pro-202405?wid=680&hei=528&fmt=p-jpg&qlt=95&.v=aDFmUE8yL0ZIcG1CVlF3ejZoSTBUbTF4V1ZRMnQ3VUZxOW9XbE84blhkazJzUm9kdjFCbFNETWhUL0NFUjdrYUVnTTR0dy9GMG1wdkgrK3EyQ1ZzOVk5emI2RVlYSVRkMzZLOS9VQVhQeWM",
+    "description": "iPad Pro with M2 chip, Liquid Retina XDR display, and Apple Pencil support.",
+    "rating": 4.7,
+    "reviewsCount": 140
+  },
+  {
+    "id": "7",
+    "title": "iPad Air",
+    "category": "Tablet",
+    "price": "$549",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-card-40-air-202405?wid=680&hei=528&fmt=p-jpg&qlt=95&.v=U0psRWR6Z2xkY3dwRTZYSCtyQXNFVzF4V1ZRMnQ3VUZxOW9XbE84blhkazJzUm9kdjFCbFNETWhUL0NFUjdrYUVnTTR0dy9GMG1wdkgrK3EyQ1ZzOWE5aFE4VmtCSkdBUVZYOWx3MEhPK1E",
+    "description": "iPad Air features an 11- or 13-inch Liquid Retina display, M3 chip, Apple Intelligence, 12MP Center Stage front camera, and supports Apple Pencil Pro.",
+    "rating": 4.6,
+    "reviewsCount": 102
+  },
+  {
+    "id": "8",
+    "title": "Apple Vision",
+    "category": "VR",
+    "price": "$3499",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/vision-pro-card-66-vision-pro-202401?wid=1172&hei=588&fmt=p-jpg&qlt=95&.v=L1pSZ3crYzQyYi9oWFMxYnBIUU14azUrWElEbWtOZDFDbzZYSVhpQUIvTlZvZmlMM3N4SDd4NWN5TUoxS1ZZYW5NdFJkNDBiOXRUSlVaK3lBZEdMdHVNM1h5czhyMUN2c0pBS1U0K0MzQUZwZks0UFZQeHE4ZEZRRXZLbEhCdTE",
+    "description": "Apple Watch Ultra with improved battery life, GPS, and water resistance.",
+    "rating": 4.6,
+    "reviewsCount": 115
+  },
+  {
+    "id": "9",
+    "title": "Apple Pencil Pro",
+    "category": "Accessories",
+    "price": "$119",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MX2D3?wid=532&hei=582&fmt=png-alpha&.v=YVo4RFdhVU5yOEtndnBqTVBDZytYQUhqc0NvK2RZTVd5TWVhUDFuQlo0MlVSVEd3WGxyWkRkbCttOFdLT3Y0VUdXQ1pIVUZFeHUrOEx0QnlPY1lrdWc",
+    "description": "Apple Watch Series 9 with fitness tracking, heart monitoring, and always-on display.",
+    "rating": 4.4,
+    "reviewsCount": 98
+  },
+  {
+    "id": "10",
+    "title": "AirPods Max",
+    "category": "Earbuds",
+    "price": "$549",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-max-select-202409-purple_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=azQxRkVJKzd6V3J0aGNqWFhLMzBmdEFZMGtjOXNTYXJEaHFYa1lFVzIyUnJHdFc3SWNOdWRSclF6WTRFc2h1eFJnYUxCQWt1UDJiRlJNZVhPYkVVc2hXdERnUW81QWI5aTlucjZuTWh1dnhzQVNZV1grZHBseDduSWhqSlA3QUE",
+    "description": "The ultimate over-ear personal listening experience — in five fresh colors and fast charging with USB-C",
+    "rating": 4.4,
+    "reviewsCount": 210
+  },
+  {
+    "id": "11",
+    "title": "AirPods 3rd Gen",
+    "category": "Earbuds",
+    "price": "$199",
+    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-pro-3-hero-select-202509?wid=400&hei=400&fmt=jpeg&qlt=90&.v=cmp4MmZ6OWxOeHNNTXh4SzlBNUpEb1RucE9zZTI5eEREaWZpY29lSld3eVRLNDVIb25yeWxTSzhxdXNNaFBBZmJGcXNRQnFCV0w3WVRjTExvdm1ic1YxRUxFRmRlWDBITzhnRmZ5OTRmaVdKTExiOEFsRmxtQ2Nua0tRSC83MkI",
+    "description": "AirPods 3rd generation with adaptive EQ and spatial audio support.",
+    "rating": 4.3,
+    "reviewsCount": 145
+  }
+]
